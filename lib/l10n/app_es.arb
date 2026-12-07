@@ -10,6 +10,8 @@
   "themeDarkTooltip": "Tema oscuro",
   "languageTooltip": "Idioma",
   "rateAppTooltip": "Valorar PuraPDF+",
+  "shareAppTooltip": "Compartir PuraPDF+",
+  "shareAppMessage": "Uso PuraPDF+ para editar, firmar, unir y escanear PDF de forma privada en el móvil: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button",
   "privacySettingsTooltip": "Configuración de privacidad",
   "featureMergeTitle": "Combinar PDFs",
   "featureMergeSubtitle": "Combinar varios documentos",

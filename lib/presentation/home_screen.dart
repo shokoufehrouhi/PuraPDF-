@@ -86,6 +86,13 @@ class _HomeScreenState extends ConsumerState<HomeScreen> {
               onPressed: ReviewService.instance.openStoreListing,
             ),
           IconButton(
+            icon: const Icon(Icons.share_outlined),
+            tooltip: AppLocalizations.of(context).shareAppTooltip,
+            onPressed: () => SharePlus.instance.share(
+              ShareParams(text: AppLocalizations.of(context).shareAppMessage),
+            ),
+          ),
+          IconButton(
             icon: Icon(_themeIcon(themeMode)),
             tooltip: _themeLabel(context, themeMode),
             onPressed: () =>

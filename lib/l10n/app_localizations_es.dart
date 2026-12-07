@@ -41,6 +41,13 @@ class AppLocalizationsEs extends AppLocalizations {
   String get rateAppTooltip => 'Valorar PuraPDF+';
 
   @override
+  String get shareAppTooltip => 'Compartir PuraPDF+';
+
+  @override
+  String get shareAppMessage =>
+      'Uso PuraPDF+ para editar, firmar, unir y escanear PDF de forma privada en el móvil: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button';
+
+  @override
   String get privacySettingsTooltip => 'Configuración de privacidad';
 
   @override

@@ -41,6 +41,13 @@ class AppLocalizationsTr extends AppLocalizations {
   String get rateAppTooltip => 'PuraPDF+\'yı değerlendir';
 
   @override
+  String get shareAppTooltip => 'PuraPDF+\'yı paylaş';
+
+  @override
+  String get shareAppMessage =>
+      'PDF\'leri telefonumda gizlilikle düzenlemek, imzalamak, birleştirmek ve taramak için PuraPDF+ kullanıyorum: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button';
+
+  @override
   String get privacySettingsTooltip => 'Gizlilik ayarları';
 
   @override

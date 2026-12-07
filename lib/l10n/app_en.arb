@@ -10,6 +10,8 @@
   "themeDarkTooltip": "Dark theme",
   "languageTooltip": "Language",
   "rateAppTooltip": "Rate PuraPDF+",
+  "shareAppTooltip": "Share PuraPDF+",
+  "shareAppMessage": "I use PuraPDF+ to edit, sign, merge and scan PDFs privately on my phone: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button",
   "privacySettingsTooltip": "Privacy settings",
   "featureMergeTitle": "Merge PDFs",
   "featureMergeSubtitle": "Combine multiple documents",

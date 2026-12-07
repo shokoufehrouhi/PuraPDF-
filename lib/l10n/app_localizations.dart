@@ -166,6 +166,18 @@ abstract class AppLocalizations {
   /// **'Rate PuraPDF+'**
   String get rateAppTooltip;
 
+  /// No description provided for @shareAppTooltip.
+  ///
+  /// In en, this message translates to:
+  /// **'Share PuraPDF+'**
+  String get shareAppTooltip;
+
+  /// No description provided for @shareAppMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'I use PuraPDF+ to edit, sign, merge and scan PDFs privately on my phone: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button'**
+  String get shareAppMessage;
+
   /// No description provided for @privacySettingsTooltip.
   ///
   /// In en, this message translates to:
