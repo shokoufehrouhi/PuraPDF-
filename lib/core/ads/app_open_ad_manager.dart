@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
+import '../update/update_service.dart';
 import 'ad_ids.dart';
 import 'ads_support.dart';
 
@@ -57,6 +58,10 @@ class AppOpenAdManager {
     final Completer<void>? completer = _loadCompleter;
     if (completer == null) return; // preload() was never called
     await Future.any([completer.future, Future<void>.delayed(timeout)]);
+
+    // Never over the update dialog (main.dart already waits for it, this
+    // is the backstop).
+    if (UpdateService.instance.dialogOpen) return;
 
     final AppOpenAd? ad = _ad;
     if (ad == null) return;

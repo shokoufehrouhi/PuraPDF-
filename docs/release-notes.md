@@ -4,39 +4,39 @@ Paste the block for each language into Play Console → Release → "Release
 notes". Each is well under the 500-character limit per language. The tags
 below are exactly what Play Console's multi-language box expects.
 
-## Next release (1.1.2 — animated splash + first-launch ad fix)
+## Next release (1.1.3 — share button)
 
 ```
 <en-US>
-• New animated launch screen.
-• Smoother first start: no ad covers the language screen before you choose your language.
+• New Share button on the home screen: tell friends about PuraPDF+.
+• Small improvements and fixes.
 </en-US>
 <de-DE>
-• Neuer animierter Startbildschirm.
-• Reibungsloserer erster Start: Vor der Sprachauswahl wird keine Werbung mehr über dem Sprachbildschirm angezeigt.
+• Neue Teilen-Schaltfläche auf dem Startbildschirm: Empfiehl PuraPDF+ deinen Freunden.
+• Kleine Verbesserungen und Fehlerbehebungen.
 </de-DE>
 <es-ES>
-• Nueva pantalla de inicio animada.
-• Primer inicio más fluido: ya no aparece un anuncio sobre la pantalla de idioma antes de elegir tu idioma.
+• Nuevo botón Compartir en la pantalla de inicio: recomienda PuraPDF+ a tus amigos.
+• Pequeñas mejoras y correcciones.
 </es-ES>
 <es-419>
-• Nueva pantalla de inicio animada.
-• Primer inicio más fluido: ya no aparece un anuncio sobre la pantalla de idioma antes de elegir tu idioma.
+• Nuevo botón Compartir en la pantalla de inicio: recomienda PuraPDF+ a tus amigos.
+• Pequeñas mejoras y correcciones.
 </es-419>
 <es-US>
-• Nueva pantalla de inicio animada.
-• Primer inicio más fluido: ya no aparece un anuncio sobre la pantalla de idioma antes de elegir tu idioma.
+• Nuevo botón Compartir en la pantalla de inicio: recomienda PuraPDF+ a tus amigos.
+• Pequeñas mejoras y correcciones.
 </es-US>
 <tr-TR>
-• Yeni animasyonlu açılış ekranı.
-• Daha akıcı ilk açılış: Dilinizi seçmeden önce dil ekranının üzerinde artık reklam çıkmıyor.
+• Ana ekranda yeni Paylaş düğmesi: PuraPDF+'yı arkadaşlarına öner.
+• Küçük iyileştirmeler ve hata düzeltmeleri.
 </tr-TR>
 <ar>
-• شاشة بدء جديدة ومتحركة.
-• بداية أولى أكثر سلاسة: لن يظهر إعلان فوق شاشة اللغة قبل أن تختار لغتك.
+• زر مشاركة جديد في الشاشة الرئيسية: أخبر أصدقاءك عن PuraPDF+.
+• تحسينات وإصلاحات صغيرة.
 </ar>
 <fa-IR>
-• صفحه‌ی شروع جدید و متحرک.
-• اولین اجرای روان‌تر: قبل از انتخاب زبان، دیگر تبلیغی روی صفحه‌ی انتخاب زبان نمایش داده نمی‌شود.
+• دکمه‌ی جدید اشتراک‌گذاری در صفحه‌ی اصلی: PuraPDF+ را به دوستانتان معرفی کنید.
+• بهبودها و رفع اشکالات کوچک.
 </fa-IR>
 ```

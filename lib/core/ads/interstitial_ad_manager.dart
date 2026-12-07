@@ -2,6 +2,7 @@ import 'dart:async';
 
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
+import '../update/update_service.dart';
 import 'ad_ids.dart';
 import 'ads_support.dart';
 
@@ -90,6 +91,9 @@ class InterstitialAdManager {
   }
 
   Future<void> _showBeforeOperation() async {
+    // No ad while the update dialog is up; don't count this operation
+    // either, so the "first operation" ad still comes once it's closed.
+    if (UpdateService.instance.dialogOpen) return;
     _operationCount++;
     final bool isRewardedSlot = _operationCount % operationsPerAd == 0;
     final bool shouldShow = _operationCount == 1 || isRewardedSlot;

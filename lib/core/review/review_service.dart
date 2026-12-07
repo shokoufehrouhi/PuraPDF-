@@ -20,8 +20,8 @@ class ReviewService {
 
   static final ReviewService instance = ReviewService._();
 
-  static const int successesBeforePrompt = 3;
-  static const int daysBetweenPrompts = 60;
+  static const int successesBeforePrompt = 2;
+  static const int daysBetweenPrompts = 30;
 
   static const String _successCountKey = 'purapdf_review_success_count';
   static const String _lastPromptKey = 'purapdf_review_last_prompt_ms';

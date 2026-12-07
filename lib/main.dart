@@ -7,6 +7,7 @@ import 'package:intl/date_symbol_data_local.dart';
 import 'package:sentry_flutter/sentry_flutter.dart';
 
 import 'core/ads/ads_service.dart';
+import 'core/update/update_service.dart';
 import 'core/crash/sentry_config.dart';
 import 'core/locale/app_language.dart';
 import 'core/locale/locale_controller.dart';
@@ -55,8 +56,12 @@ Future<void> main() async {
   // appOpen.preload() (right at its end), so showIfReady() has to run
   // after init() actually gets there, or it'd find nothing preloaded yet
   // and skip the app-open ad for this launch every time.
+  // The update prompt runs first and is awaited: the app-open ad must not
+  // show over the dialog, so it waits and appears right after it closes
+  // (immediately, when there's no update).
   unawaited(
     AdsService.instance.init().then((_) async {
+      await UpdateService.instance.checkAndPrompt();
       // First launch: the language picker is on screen, and an ad popping
       // up over it before the user has even chosen a language is a bad
       // first impression - skip the app-open ad until a language is saved.
