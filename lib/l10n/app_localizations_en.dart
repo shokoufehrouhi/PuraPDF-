@@ -48,6 +48,10 @@ class AppLocalizationsEn extends AppLocalizations {
       'I use PuraPDF+ to edit, sign, merge and scan PDFs privately on my phone: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button';
 
   @override
+  String get adsNoInternet =>
+      'Internet connection problem. Please check your connection.';
+
+  @override
   String get privacySettingsTooltip => 'Privacy settings';
 
   @override

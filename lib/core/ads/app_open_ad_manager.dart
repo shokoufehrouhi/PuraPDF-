@@ -5,6 +5,7 @@ import 'package:google_mobile_ads/google_mobile_ads.dart';
 import '../update/update_service.dart';
 import 'ad_ids.dart';
 import 'ads_support.dart';
+import 'offline_notice.dart';
 
 /// Loads and shows one app-open ad per app launch — the user wants a short
 /// ad right when the app opens, on top of (not instead of) the interstitial
@@ -64,7 +65,10 @@ class AppOpenAdManager {
     if (UpdateService.instance.dialogOpen) return;
 
     final AppOpenAd? ad = _ad;
-    if (ad == null) return;
+    if (ad == null) {
+      unawaited(OfflineNotice.notifyIfOffline());
+      return;
+    }
     _ad = null;
 
     final Completer<void> done = Completer<void>();

@@ -178,6 +178,12 @@ abstract class AppLocalizations {
   /// **'I use PuraPDF+ to edit, sign, merge and scan PDFs privately on my phone: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button'**
   String get shareAppMessage;
 
+  /// No description provided for @adsNoInternet.
+  ///
+  /// In en, this message translates to:
+  /// **'Internet connection problem. Please check your connection.'**
+  String get adsNoInternet;
+
   /// No description provided for @privacySettingsTooltip.
   ///
   /// In en, this message translates to:

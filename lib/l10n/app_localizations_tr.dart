@@ -48,6 +48,10 @@ class AppLocalizationsTr extends AppLocalizations {
       'PDF\'leri telefonumda gizlilikle düzenlemek, imzalamak, birleştirmek ve taramak için PuraPDF+ kullanıyorum: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button';
 
   @override
+  String get adsNoInternet =>
+      'İnternet bağlantı sorunu. Lütfen bağlantını kontrol et.';
+
+  @override
   String get privacySettingsTooltip => 'Gizlilik ayarları';
 
   @override

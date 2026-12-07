@@ -12,6 +12,7 @@
   "rateAppTooltip": "امتیاز به PuraPDF+",
   "shareAppTooltip": "اشتراک‌گذاری PuraPDF+",
   "shareAppMessage": "من از PuraPDF+ برای ویرایش، امضا، ادغام و اسکن خصوصی PDF روی گوشی‌ام استفاده می‌کنم: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button",
+  "adsNoInternet": "مشکل اتصال به اینترنت دارید. لطفاً اتصال خود را بررسی کنید.",
   "privacySettingsTooltip": "تنظیمات حریم خصوصی",
   "featureMergeTitle": "ادغام PDF",
   "featureMergeSubtitle": "ترکیب چند سند",

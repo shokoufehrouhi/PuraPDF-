@@ -12,6 +12,7 @@
   "rateAppTooltip": "قيّم PuraPDF+",
   "shareAppTooltip": "شارك PuraPDF+",
   "shareAppMessage": "أستخدم PuraPDF+ لتحرير ملفات PDF وتوقيعها ودمجها ومسحها ضوئيًا بخصوصية على هاتفي: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button",
+  "adsNoInternet": "مشكلة في الاتصال بالإنترنت. يرجى التحقق من اتصالك.",
   "privacySettingsTooltip": "إعدادات الخصوصية",
   "featureMergeTitle": "دمج ملفات PDF",
   "featureMergeSubtitle": "دمج عدة مستندات",

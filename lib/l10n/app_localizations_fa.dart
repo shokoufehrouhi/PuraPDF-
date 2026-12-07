@@ -48,6 +48,10 @@ class AppLocalizationsFa extends AppLocalizations {
       'من از PuraPDF+ برای ویرایش، امضا، ادغام و اسکن خصوصی PDF روی گوشی‌ام استفاده می‌کنم: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button';
 
   @override
+  String get adsNoInternet =>
+      'مشکل اتصال به اینترنت دارید. لطفاً اتصال خود را بررسی کنید.';
+
+  @override
   String get privacySettingsTooltip => 'تنظیمات حریم خصوصی';
 
   @override

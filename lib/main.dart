@@ -7,6 +7,7 @@ import 'package:intl/date_symbol_data_local.dart';
 import 'package:sentry_flutter/sentry_flutter.dart';
 
 import 'core/ads/ads_service.dart';
+import 'core/app_keys.dart';
 import 'core/update/update_service.dart';
 import 'core/crash/sentry_config.dart';
 import 'core/locale/app_language.dart';
@@ -72,9 +73,6 @@ Future<void> main() async {
   );
 }
 
-/// Lets `_ShareIntentGate` push a route from a lifecycle callback, which
-/// has no `BuildContext` of its own to work with.
-final GlobalKey<NavigatorState> rootNavigatorKey = GlobalKey<NavigatorState>();
 
 class PuraPdfApp extends ConsumerStatefulWidget {
   const PuraPdfApp({super.key});
@@ -128,6 +126,7 @@ class _PuraPdfAppState extends ConsumerState<PuraPdfApp>
 
     return MaterialApp(
       navigatorKey: rootNavigatorKey,
+      scaffoldMessengerKey: appMessengerKey,
       navigatorObservers: [downloadSnackBarObserver],
       title: 'PuraPDF+',
       debugShowCheckedModeBanner: false,

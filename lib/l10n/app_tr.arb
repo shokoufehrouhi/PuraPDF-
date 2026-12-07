@@ -12,6 +12,7 @@
   "rateAppTooltip": "PuraPDF+'yı değerlendir",
   "shareAppTooltip": "PuraPDF+'yı paylaş",
   "shareAppMessage": "PDF'leri telefonumda gizlilikle düzenlemek, imzalamak, birleştirmek ve taramak için PuraPDF+ kullanıyorum: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button",
+  "adsNoInternet": "İnternet bağlantı sorunu. Lütfen bağlantını kontrol et.",
   "privacySettingsTooltip": "Gizlilik ayarları",
   "featureMergeTitle": "PDF'leri Birleştir",
   "featureMergeSubtitle": "Birden fazla belgeyi birleştir",

@@ -1,8 +1,11 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:google_mobile_ads/google_mobile_ads.dart';
 
 import '../../core/ads/ad_ids.dart';
 import '../../core/ads/ads_support.dart';
+import '../../core/ads/offline_notice.dart';
 
 /// Renders a banner ad, or nothing on platforms `google_mobile_ads` doesn't
 /// support (macOS, web, desktop) — see [adsSupported].
@@ -31,7 +34,10 @@ class _BannerAdWidgetState extends State<BannerAdWidget> {
         onAdLoaded: (ad) {
           if (mounted) setState(() => _ad = ad as BannerAd);
         },
-        onAdFailedToLoad: (ad, error) => ad.dispose(),
+        onAdFailedToLoad: (ad, error) {
+          ad.dispose();
+          unawaited(OfflineNotice.notifyIfOffline());
+        },
       ),
     );
     ad.load();

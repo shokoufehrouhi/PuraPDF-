@@ -5,6 +5,7 @@ import 'package:google_mobile_ads/google_mobile_ads.dart';
 import '../update/update_service.dart';
 import 'ad_ids.dart';
 import 'ads_support.dart';
+import 'offline_notice.dart';
 
 /// Loads interstitial ads and shows one before an operation — always on
 /// the very first operation of the app session, then every [operationsPerAd]
@@ -107,6 +108,7 @@ class InterstitialAdManager {
     final InterstitialAd? ad = _ad;
     if (ad == null) {
       preload();
+      unawaited(OfflineNotice.notifyIfOffline());
       return;
     }
 
@@ -132,6 +134,7 @@ class InterstitialAdManager {
     final RewardedInterstitialAd? ad = _rewardedAd;
     if (ad == null) {
       _preloadRewarded();
+      unawaited(OfflineNotice.notifyIfOffline());
       return;
     }
 

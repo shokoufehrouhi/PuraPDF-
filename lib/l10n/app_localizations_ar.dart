@@ -48,6 +48,10 @@ class AppLocalizationsAr extends AppLocalizations {
       'أستخدم PuraPDF+ لتحرير ملفات PDF وتوقيعها ودمجها ومسحها ضوئيًا بخصوصية على هاتفي: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button';
 
   @override
+  String get adsNoInternet =>
+      'مشكلة في الاتصال بالإنترنت. يرجى التحقق من اتصالك.';
+
+  @override
   String get privacySettingsTooltip => 'إعدادات الخصوصية';
 
   @override

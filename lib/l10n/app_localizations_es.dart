@@ -48,6 +48,10 @@ class AppLocalizationsEs extends AppLocalizations {
       'Uso PuraPDF+ para editar, firmar, unir y escanear PDF de forma privada en el móvil: https://play.google.com/store/apps/details?id=com.purapdf.purapdf&utm_source=app_share&utm_medium=share_button';
 
   @override
+  String get adsNoInternet =>
+      'Problema de conexión a Internet. Revisa tu conexión.';
+
+  @override
   String get privacySettingsTooltip => 'Configuración de privacidad';
 
   @override
