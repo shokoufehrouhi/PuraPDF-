@@ -22,6 +22,7 @@ import 'package:image/image.dart' as img;
 import 'package:integration_test/integration_test.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:purapdf/l10n/app_localizations.dart';
+import 'package:purapdf/core/app_keys.dart';
 import 'package:purapdf/main.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:syncfusion_flutter_pdf/pdf.dart';
@@ -498,11 +499,12 @@ void main() {
         child: const ProviderScope(child: PuraPdfApp()),
       ),
     );
-    await _wait(t, 1200);
+    // The 3 s animated splash (SplashOverlay) covers the first screen.
+    await _wait(t, 4000);
 
     // ---- start: language picker, home, menus
     await _shot(t, '00_home/01_language_picker');
-    await _tap(t, find.text('English'), wait: 1200);
+    await _tap(t, find.text('English'), wait: 1500);
     await _shot(t, '00_home/02_home_organize');
     await _tap(t, find.text(l.categoryEditProtect));
     await _shot(t, '00_home/03_home_edit_protect');
@@ -526,12 +528,16 @@ void main() {
       await _tap(t, themeButton(), wait: 700);
     }
     await _shot(t, '00_home/06_home_light');
+    debugPrint('STEP back-to-dark loop');
     for (int i = 0;
         i < 3 && find.byIcon(Icons.dark_mode_outlined).evaluate().isEmpty;
         i++) {
+      debugPrint('STEP theme tap $i');
       await _tap(t, themeButton(), wait: 700);
     }
+    debugPrint('STEP recents tap');
     await _tap(t, find.byTooltip(l.recentsTooltip), wait: 700);
+    debugPrint('STEP recents shot');
     await _shot(t, '00_home/07_recents_empty');
     await _tap(t, find.byTooltip(l.backToToolsTooltip));
 
